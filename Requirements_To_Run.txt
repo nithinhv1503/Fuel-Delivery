@@ -1,0 +1,42 @@
+================================================
+FUEL DELIVERY MANAGEMENT SYSTEM - REQUIREMENTS
+================================================
+
+PREREQUISITES (What you need installed on your computer):
+1. Node.js (Version 16 or higher recommended). Download from https://nodejs.org/
+2. MongoDB database (Local Installation OR MongoDB Atlas cloud account)
+3. An active internet connection (to install npm packages and load map tiles).
+
+================================================
+HOW TO RUN THE PROJECT
+================================================
+
+You need to run TWO servers simultaneously: one for the Backend and one for the Frontend.
+
+--- STEP 1: RUN THE BACKEND ---
+1. Open a terminal (Command Prompt or PowerShell).
+2. Navigate into the backend folder:
+   cd path/to/Fuel-Delivery/backend
+3. Install the required Node packages:
+   npm install
+4. Environment Setup: 
+   Create a file exactly named ".env" inside the `backend` folder. Add the following lines inside it:
+     PORT=5000
+     NODE_ENV=development
+     MONGO_URI=your_mongodb_connection_string_here
+     JWT_SECRET=super_secret_key_word
+5. Start the backend server:
+   node server.js 
+   (The server will start on port 5000)
+
+--- STEP 2: RUN THE FRONTEND ---
+1. Open a NEW, separate terminal window.
+2. Navigate into the frontend folder:
+   cd path/to/Fuel-Delivery/frontend
+3. Install the required React packages:
+   npm install
+4. Start the frontend application:
+   npm run dev
+5. Open your web browser and go to the link Vite provides in your terminal (Usually http://localhost:5173).
+
+You're done! You can now log into the application.
