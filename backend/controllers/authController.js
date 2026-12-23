@@ -1,12 +1,19 @@
 const User = require('../models/User');
 const generateToken = require('../utils/generateToken');
 
+// Roles a visitor may choose at sign-up. Admins must be created directly in the database.
+const SELF_SIGNUP_ROLES = ['customer', 'driver'];
+
 // @desc    Register a new user
 // @route   POST /api/v1/auth/register
 // @access  Public
 const registerUser = async (req, res) => {
     try {
-        const { name, email, password, role, phoneNumber } = req.body;
+        const { name, email, password, role = 'customer', phoneNumber } = req.body;
+
+        if (!SELF_SIGNUP_ROLES.includes(role)) {
+            return res.status(400).json({ message: 'Role must be customer or driver' });
+        }
 
         // Check if user exists
         const userExists = await User.findOne({ email });
