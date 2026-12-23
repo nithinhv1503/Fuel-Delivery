@@ -1,17 +1,17 @@
 # ⛽ Fuel Delivery Management System
 
-A full-stack, enterprise-grade web application designed for on-demand fuel delivery, built using the robust MERN stack (MongoDB, Express, React, Node.js). 
+A full-stack web application for on-demand fuel delivery, built using the MERN stack (MongoDB, Express, React, Node.js). 
 
-This system provides a dynamic, real-time experience with dedicated portals for Customers to place and track orders, and for Drivers to receive map routing and fulfill them efficiently.
+Customers place orders and follow their status. Drivers accept orders, see a route map and mark them as delivered. Order lists refresh every five seconds.
 
 ---
 
 ## 🌟 Key Features
 
-- **Multi-Role Dashboards**: Secure, dedicated interfaces and permissions for Customers, Drivers, and Administrators using JWT Authentication.
-- **Live Location Tracking**: Customers have an interactive tracking map that synchronizes seamlessly with the Driver's location and delivery statuses.
-- **Premium Map Interface**: Uses a high-quality Google Maps "Streets" view tile integration via Leaflet for professional, enterprise-grade mapping and routing.
-- **Dynamic Order Workflows**: A complete lifecycle management system—from request payload generation to final delivery confirmation.
+- **Multi-Role Dashboards**: Separate screens for customers and drivers, with JWT authentication and role-based API access. The API also supports an admin role, which cannot be chosen at sign-up.
+- **Route Map**: Shows the route from the driver to the delivery address. The driver's position is a fixed demo location; live GPS tracking is not built yet.
+- **Map Interface**: Built with Leaflet and Leaflet Routing Machine.
+- **Dynamic Order Workflows**: Orders move from Pending to Accepted to Delivered.
 
 ---
 
